@@ -34,5 +34,5 @@ Then you can just switch between accounts easily without Telegram Premium
 $ ox <output from the command above>
 ```
 
-# Requiriments
+# Requirements
 Go >= 1.26.4
